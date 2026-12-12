@@ -30,7 +30,7 @@ claude plugin install permitude --scope project
 ### Codex CLI
 
 ```bash
-codex plugin marketplace add Po-Hsun-Su/permitude-plugin
+codex plugin marketplace add permitude/permitude-plugin
 codex plugin add permitude@permitude
 ```
 
@@ -45,7 +45,7 @@ To remove it: `codex plugin remove permitude@permitude`.
 ### Antigravity CLI
 
 ```bash
-agy plugin install https://github.com/Po-Hsun-Su/permitude-plugin
+agy plugin install https://github.com/permitude/permitude-plugin
 ```
 
 Needs Antigravity CLI 1.4.0 or later (`agy --version`). This installs for
@@ -56,7 +56,7 @@ your whole machine. To remove it: `agy plugin uninstall permitude`.
 Read the files first, or load them for one Claude Code session only:
 
 ```bash
-git clone https://github.com/Po-Hsun-Su/permitude-plugin
+git clone https://github.com/permitude/permitude-plugin
 claude --plugin-dir ./permitude-plugin
 ```
 
