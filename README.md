@@ -7,7 +7,7 @@ lot, and get the drawings for your permit.
 
 ## Requirements
 
-- Claude Code, Codex CLI or Antigravity CLI, with an active subscription
+- The Claude app, Claude Code, Codex CLI or Antigravity CLI, with an active subscription
 - `git` and Python 3 (usually already there on macOS and Linux)
 - On Windows: [Git for Windows](https://git-scm.com/install/windows) and
   [Python 3.13 from the Microsoft Store](https://apps.microsoft.com/detail/9pnrbtzxmb4z).
@@ -15,9 +15,20 @@ lot, and get the drawings for your permit.
 
 ## Install
 
-Run these in the folder you'll design in.
+### Claude app
+
+On Mac or Windows, open **Code** in the [Claude app](https://claude.ai/download),
+pick a new folder for your project, and send this:
+
+```text
+Install the Permitude plugin in this folder, with the claude program that runs this session (not one on PATH): claude plugin marketplace add https://get.permitude.com/.claude-plugin/marketplace.json, then claude plugin install permitude --scope project. Then carry on here: call read_reference with what: sdk, and ask me what I want to build.
+```
+
+Click **Allow** when it asks.
 
 ### Claude Code
+
+Run these in the folder you'll design in.
 
 ```bash
 claude plugin marketplace add https://get.permitude.com/.claude-plugin/marketplace.json
