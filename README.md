@@ -8,10 +8,9 @@ lot, and get the drawings for your permit.
 ## Requirements
 
 - The Claude app, Claude Code, Codex CLI or Antigravity CLI, with an active subscription
-- `git` and Python 3 (usually already there on macOS and Linux)
-- On Windows: [Git for Windows](https://git-scm.com/install/windows) and
-  [Python 3.13 from the Microsoft Store](https://apps.microsoft.com/detail/9pnrbtzxmb4z).
-  Not the python.org installer: it has no `python3` command.
+- `curl` and `tar`. Both come with macOS, Linux and Windows 10 or later.
+- For the Claude app and Claude Code: `git` (usually already there on macOS
+  and Linux). On Windows, get [Git for Windows](https://git-scm.com/install/windows).
 
 ## Install
 
@@ -40,44 +39,48 @@ claude plugin install permitude --scope project
 
 ### Codex CLI
 
+Run these in the folder you'll design in.
+
 ```bash
-codex plugin marketplace add permitude/permitude-plugin
-codex plugin add permitude@permitude
+codex mcp add permitude --url https://mcp.permitude.com/v1/mcp
+codex -c sandbox_workspace_write.network_access=true
 ```
 
-This installs for your whole machine. Then start Codex in your folder and
-type:
+The first line adds Permitude and opens your browser to sign in. If you sign
+in later, run `codex mcp login permitude`.
 
-- `/hooks`, and trust both hooks
-- `/mcp login permitude` to sign in
+The second starts Codex. Your agent sends and gets files with `curl`, so Codex
+must let it reach the internet. To skip `-c …` next time, add this to
+`~/.codex/config.toml`:
 
-To remove it: `codex plugin remove permitude@permitude`.
+```toml
+[sandbox_workspace_write]
+network_access = true
+```
+
+This adds Permitude for your whole computer. To remove it:
+`codex mcp remove permitude`.
 
 ### Antigravity CLI
 
 ```bash
-agy plugin install https://github.com/permitude/permitude-plugin
+agy mcp add permitude https://mcp.permitude.com/v1/mcp
 ```
 
-Needs Antigravity CLI 1.4.0 or later (`agy --version`). This installs for
-your whole machine. To remove it: `agy plugin uninstall permitude`.
-
-## Try it without installing
-
-Read the files first, or load them for one Claude Code session only:
-
-```bash
-git clone https://github.com/permitude/permitude-plugin
-claude --plugin-dir ./permitude-plugin
-```
+This adds Permitude for your whole computer. To remove it:
+`agy mcp remove permitude`.
 
 ## Privacy
 
-Permitude gets the design file when a check runs (its name inside your
-folder, never where that folder is on your computer), your project's address
-record with every call your agent makes to Permitude, and a problem note only
-if your agent sends one. Never your messages or other files. Details:
-<https://permitude.com/privacy>.
+The plugin adds Permitude's tools to your agent. It runs nothing on your
+computer.
+
+Your agent names your project in each call it makes about it. When it
+checks your design, it sends the design file and its name, never where that
+folder is on your computer. It sends a problem note only if it writes one.
+Permitude's tools never ask for your messages or your other files.
+
+Details: <https://permitude.com/privacy>.
 
 ## Auto mode and problem notes
 
