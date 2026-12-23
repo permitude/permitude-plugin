@@ -20,7 +20,7 @@ On Mac or Windows, open **Code** in the [Claude app](https://claude.ai/download)
 pick a new folder for your project, and send this:
 
 ```text
-Install the Permitude plugin in this folder, with the claude program that runs this session (not one on PATH): claude plugin marketplace add https://get.permitude.com/.claude-plugin/marketplace.json, then claude plugin install permitude --scope project. Then carry on here: call read_reference with what: sdk, and ask me what I want to build.
+Install the Permitude plugin in this folder, with the claude program that runs this session (not one on PATH): claude plugin marketplace add https://get.permitude.com/.claude-plugin/marketplace.json, then claude plugin install permitude --scope project. Then carry on here: call read_reference with what: manual, and ask me what I want to build.
 ```
 
 Click **Allow** when it asks.
@@ -75,10 +75,10 @@ This adds Permitude for your whole computer. To remove it:
 The plugin adds Permitude's tools to your agent. It runs nothing on your
 computer.
 
-Your agent names your project in each call it makes about it. When it
-checks your design, it sends the design file with `git`, under the name you
-use on Permitude, and never where that folder is on your computer. It sends
-a problem note only if it writes one.
+Your agent names your project in each call it makes about it. It sends your
+design's files with `git`, under the name you use on Permitude, and never
+where that folder is on your computer. It sends a problem note only if it
+writes one.
 Permitude's tools never ask for your messages or your other files.
 
 Details: <https://permitude.com/privacy>.

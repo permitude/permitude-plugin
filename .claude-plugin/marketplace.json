@@ -4,7 +4,7 @@
     "name": "Permitude",
     "url": "https://permitude.com"
   },
-  "description": "Design your project with your own coding agent: it writes the design, and Permitude checks it and draws its sheets. The studio is where you review each build.",
+  "description": "Design your project with your own coding agent: it draws the design in a CAD tool, and Permitude shows you every version in 3D, with its permit sheets and its shopping list.",
   "plugins": [
     {
       "name": "permitude",
@@ -12,7 +12,7 @@
         "source": "url",
         "url": "https://github.com/permitude/permitude-plugin.git"
       },
-      "description": "Design your project with your own coding agent: it writes the design, and Permitude checks it and draws its sheets. The studio is where you review each build."
+      "description": "Design your project with your own coding agent: it draws the design in a CAD tool, and Permitude shows you every version in 3D, with its permit sheets and its shopping list."
     }
   ]
 }

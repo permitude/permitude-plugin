@@ -1,13 +1,18 @@
 {
   "name": "permitude",
   "displayName": "Permitude",
-  "version": "23.0.0",
-  "description": "Design your project with your own coding agent: it writes the design, and Permitude checks it and draws its sheets. The studio is where you review each build.",
+  "version": "24.0.0",
+  "description": "Design your project with your own coding agent: it draws the design in a CAD tool, and Permitude shows you every version in 3D, with its permit sheets and its shopping list.",
   "author": {
     "name": "Permitude"
   },
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://permitude.com",
+  "repository": "https://github.com/permitude/permitude-plugin",
+  "documentationUrl": "https://github.com/permitude/permitude-plugin#readme",
+  "supportUrl": "https://github.com/permitude/permitude-plugin#support",
   "privacyPolicyUrl": "https://permitude.com/privacy",
+  "termsOfServiceUrl": "https://permitude.com/terms",
   "keywords": [
     "deck",
     "cad",
