@@ -1,7 +1,7 @@
 {
   "name": "permitude",
   "displayName": "Permitude",
-  "version": "24.0.1",
+  "version": "24.0.2",
   "description": "Design your project with your own coding agent: it draws the design in a CAD tool, and Permitude shows you every version in 3D, with its permit sheets and its shopping list.",
   "author": {
     "name": "Permitude"

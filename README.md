@@ -90,8 +90,7 @@ computer. Your agent does the work there, with:
 - **`git`**, to copy your design into your folder and send each new version to
   `mcp.permitude.com`.
 - **`curl`**, to save files like your permit packet from `mcp.permitude.com`.
-  It can also wait in the background for your next note, from
-  `studio.permitude.com`.
+  It can also wait there in the background for your next note.
 
 ## Privacy
 
