@@ -5,12 +5,21 @@ lot, and get the drawings for your permit.
 
 **Design for free.**
 
+## Try asking
+
+- "Design a 12 by 16 ft deck on the back of my house, with stairs down to the
+  yard. My address is …"
+- "Design a 12 ft square deck. I don't have an address yet."
+- "I left notes in the studio. Change the design to match."
+
 ## Requirements
 
 - The Claude app, Claude Code, Codex CLI or Antigravity CLI, with an active subscription
-- `git`, `curl` and `tar`. `curl` and `tar` come with macOS, Linux and
-  Windows 10 or later, and `git` is usually already there on macOS and Linux.
-  On Windows, get [Git for Windows](https://git-scm.com/install/windows).
+- `git` and `curl`. `curl` comes with macOS, Linux and Windows 10 or later,
+  and `git` is usually already there on macOS and Linux. On Windows, get
+  [Git for Windows](https://git-scm.com/install/windows).
+
+In the Claude app, use **Code**. Permitude isn't made for regular chat.
 
 ## Install
 
@@ -70,10 +79,21 @@ agy mcp add permitude https://mcp.permitude.com/v1/mcp
 This adds Permitude for your whole computer. To remove it:
 `agy mcp remove permitude`.
 
-## Privacy
+## What your agent runs
 
 The plugin adds Permitude's tools to your agent. It runs nothing on your
-computer.
+computer. Your agent does the work there, with:
+
+- **A CAD tool**, to draw your design. In Claude, that's 3D Builds, made by
+  Anthropic. It needs Node 22 or later, and your agent asks before getting it.
+  Other agents use the CAD tool they have, or tell you before installing one.
+- **`git`**, to copy your design into your folder and send each new version to
+  `mcp.permitude.com`.
+- **`curl`**, to save files like your permit packet from `mcp.permitude.com`.
+  It can also wait in the background for your next note, from
+  `studio.permitude.com`.
+
+## Privacy
 
 Your agent names your project in each call it makes about it. It sends your
 design's files with `git`, under the name you use on Permitude, and never
