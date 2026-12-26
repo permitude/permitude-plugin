@@ -119,3 +119,6 @@ folder):
 ## Support
 
 <support@permitude.com>
+
+Found a security problem? Write to the same address, with "Security" in the
+subject.
