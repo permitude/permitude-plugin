@@ -14,7 +14,7 @@ lot, and get the drawings for your permit.
 
 ## Requirements
 
-- The Claude app, Claude Code, Codex CLI or Antigravity CLI, with an active subscription
+- The Claude app or Claude Code, with an active subscription
 - `git` and `curl`. `curl` comes with macOS, Linux and Windows 10 or later,
   and `git` is usually already there on macOS and Linux. On Windows, get
   [Git for Windows](https://git-scm.com/install/windows).
@@ -46,37 +46,11 @@ claude plugin install permitude --scope project
 `--scope project` keeps Permitude in this folder only. To remove it:
 `claude plugin uninstall permitude --scope project`.
 
-### Codex CLI
+### Other agents
 
-Run these in the folder you'll design in.
-
-```bash
-codex mcp add permitude --url https://mcp.permitude.com/v1/mcp
-codex -c sandbox_workspace_write.network_access=true
-```
-
-The first line adds Permitude and opens your browser to sign in. If you sign
-in later, run `codex mcp login permitude`.
-
-The second starts Codex. Your agent gets files with `curl` and sends your
-design with `git`, so Codex must let it reach the internet. To skip `-c …`
-next time, add this to `~/.codex/config.toml`:
-
-```toml
-[sandbox_workspace_write]
-network_access = true
-```
-
-This adds Permitude for your whole computer. To remove it:
-`codex mcp remove permitude`.
-
-### Antigravity CLI
-
-```bash
-agy mcp add permitude https://mcp.permitude.com/v1/mcp
-```
-
-This adds Permitude for your whole computer. To remove it:
+Codex CLI and Antigravity CLI don't use this plugin.
+[permitude.com](https://permitude.com) shows how to add Permitude to them. Each
+adds it for your whole computer. To remove it: `codex mcp remove permitude` or
 `agy mcp remove permitude`.
 
 ## What your agent runs
@@ -84,9 +58,9 @@ This adds Permitude for your whole computer. To remove it:
 The plugin adds Permitude's tools to your agent. It runs nothing on your
 computer. Your agent does the work there, with:
 
-- **A CAD tool**, to draw your design. In Claude, that's 3D Builds, made by
-  Anthropic. It needs Node 22 or later, and your agent asks before getting it.
-  Other agents use the CAD tool they have, or tell you before installing one.
+- **A CAD tool**, to draw your design. That's 3D Builds, made by Anthropic. It
+  needs Node 22 or later, and your agent asks before getting it. If it can't use
+  3D Builds, it tells you before installing another tool.
 - **`git`**, to copy your design into your folder and send each new version to
   `mcp.permitude.com`.
 - **`curl`**, to save files like your permit packet from `mcp.permitude.com`.
