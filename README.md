@@ -66,6 +66,25 @@ computer. Your agent does the work there, with:
 - **`curl`**, to save files like your permit packet from `mcp.permitude.com`.
   It can also wait there in the background for your next note.
 
+## What its tools can change
+
+When you ask for it, your agent can use Permitude's tools to:
+
+- **Send your design to pros**, so they can give you a price. Your agent first
+  reads you what you're agreeing to. Each pro gets an email, and can see your
+  county and the 3D model of your house and project.
+- **Take your design back** from a pro. That also removes the contact you gave
+  them.
+- **Open a pro's price.** The pro sees that you opened it.
+- **Open or close a public link** to your 3D model. Anyone can open it, and it's
+  listed in the public gallery.
+- **Replace your viewer link.** Every copy of the old one stops working.
+
+While it designs, your agent also starts projects, puts reviews and questions in
+your viewer, picks up the notes you send, and can send Permitude a problem note.
+
+The tools can't pay or hire anyone, and they can't delete a project.
+
 ## Privacy
 
 Your agent names your project in each call it makes about it. It sends your
