@@ -97,20 +97,6 @@ Permitude's tools never ask for your messages or your other files.
 
 Details: <https://permitude.com/privacy>.
 
-## Auto mode and problem notes
-
-Auto mode asks before each problem note is sent. To skip the ask, add this
-to `.claude/settings.json` (this folder) or `~/.claude/settings.json` (every
-folder):
-
-```json
-{
-  "permissions": {
-    "allow": ["mcp__plugin_permitude_permitude__report_issue"]
-  }
-}
-```
-
 ## Support
 
 <support@permitude.com>
