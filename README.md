@@ -56,7 +56,9 @@ adds it for your whole computer. To remove it: `codex mcp remove permitude` or
 ## What your agent runs
 
 The plugin adds Permitude's tools to your agent. It runs nothing on your
-computer. Your agent does the work there, with:
+computer. Your agent does the work there. The tools' own descriptions spell
+out the commands that copy your design, save your files and wait for your notes.
+Permitude only fills in an address, a key and a file name. Your agent uses:
 
 - **A CAD tool**, to draw your design. That's 3D Builds, made by Anthropic. It
   needs Node 22 or later, and your agent asks before getting it. If it can't use
