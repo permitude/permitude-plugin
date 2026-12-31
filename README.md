@@ -23,28 +23,17 @@ In the Claude app, use **Code**. Permitude isn't made for regular chat.
 
 ## Install
 
-### Claude app
-
-On Mac or Windows, open **Code** in the [Claude app](https://claude.ai/download),
-pick a new folder for your project, and send this:
-
-```text
-Install the Permitude plugin in this folder, with the claude program that runs this session (not one on PATH): claude plugin marketplace add https://get.permitude.com/.claude-plugin/marketplace.json, then claude plugin install permitude --scope project. Then carry on here: call read_reference with what: manual, and ask me what I want to build.
-```
-
-Click **Allow** when it asks.
-
-### Claude Code
-
-Run these in the folder you'll design in.
+In Claude Code, run this in the folder you'll design in:
 
 ```bash
-claude plugin marketplace add https://get.permitude.com/.claude-plugin/marketplace.json
-claude plugin install permitude --scope project
+claude plugin install permitude --marketplace permitude/permitude-plugin --scope project
 ```
 
-`--scope project` keeps Permitude in this folder only. To remove it:
-`claude plugin uninstall permitude --scope project`.
+It installs from this repository, for that folder only. To remove it, run
+`claude plugin uninstall permitude --scope project` there.
+
+For the Claude app, [permitude.com](https://permitude.com/#install) shows the
+steps.
 
 ### Other agents
 
@@ -60,9 +49,11 @@ computer. Your agent does the work there. The tools' own descriptions spell
 out the commands that copy your design, save your files and wait for your notes.
 Permitude only fills in an address, a key and a file name. Your agent uses:
 
-- **A CAD tool**, to draw your design. That's 3D Builds, made by Anthropic. It
-  needs Node 22 or later, and your agent asks before getting it. If it can't use
-  3D Builds, it tells you before installing another tool.
+- **A CAD tool**, to draw your design. In Claude that's 3D Builds, which is part
+  of Claude. It runs on [Node.js](https://nodejs.org) 22 or later. If you don't
+  have that, your agent offers to get it from nodejs.org. Would you rather use
+  another CAD tool? That's your choice. Your agent names the one it will use, and
+  tells you first if it has to be installed.
 - **`git`**, to copy your design into your folder and send each new version to
   `mcp.permitude.com`.
 - **`curl`**, to save files like your permit packet from `mcp.permitude.com`.
